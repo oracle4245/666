@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" role="img" aria-label="스티커 장식">
+  <rect width="520" height="180" rx="20" fill="#fffdfb"/>
+  <path d="M60 44c14 0 19 13 10 24l-33 41-33-41c-9-11-3-24 10-24 10 0 16 7 23 17 7-10 14-17 23-17Z" fill="#ead3da" stroke="#c99aaa" stroke-width="3" opacity=".78"/>
+  <path d="M150 28l17 34 37 5-27 26 7 37-34-18-33 18 6-37-27-26 37-5 17-34Z" fill="#f8f2e8" stroke="#c6b6a8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M276 68c-31-49 54-78 59-18 51-25 82 54 24 70-3 57-86 43-67-12-50 15-66-56-16-40Z" fill="#fffdfb" stroke="#d8cfda" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M408 48c34-34 91-9 87 42-4 49-65 72-111 43-45-28-26-86 24-85Z" fill="#f1e3e7" stroke="#d9b9c4" stroke-width="3"/>
+  <path d="M420 86h46M438 68v38" stroke="#9f7482" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+</svg>

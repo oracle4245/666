@@ -1,0 +1,85 @@
+body[data-theme="strawberry"] {
+  --bg-main: #faf7f6;
+  --bg-paper: #fffdfb;
+  --bg-soft-pink: #f7edef;
+  --bg-muted-pink: #f1e3e7;
+  --bg-cream: #f8f2e8;
+  --pink-light: #ead3da;
+  --pink-muted: #d9b9c4;
+  --pink-accent: #c99aaa;
+  --pink-deep: #9f7482;
+  --lavender-muted: #d8cfda;
+  --beige-line: #e5d9d5;
+  --brown-soft: #8a7379;
+  --text-main: #5d5055;
+  --text-sub: #8e7f84;
+  --text-light: #ab9da2;
+  --border-soft: rgba(175, 145, 155, 0.22);
+  --shadow-soft: rgba(103, 76, 85, 0.08);
+}
+
+body[data-theme="lavender"] {
+  --bg-main: #f8f6f9;
+  --bg-paper: #fffdfc;
+  --bg-soft-pink: #f0ebf2;
+  --bg-muted-pink: #e8e0ea;
+  --bg-cream: #f7f1e9;
+  --pink-light: #ded3df;
+  --pink-muted: #cfc0d4;
+  --pink-accent: #b69dbf;
+  --pink-deep: #7f6b88;
+  --lavender-muted: #d8d0de;
+  --beige-line: #dfd7df;
+  --brown-soft: #746b78;
+  --text-main: #56505d;
+  --text-sub: #827a88;
+  --text-light: #a49ba8;
+  --border-soft: rgba(145, 128, 158, 0.22);
+  --shadow-soft: rgba(81, 68, 91, 0.08);
+}
+
+body[data-theme="mint"] {
+  --bg-main: #f7f8f4;
+  --bg-paper: #fffef8;
+  --bg-soft-pink: #edf3ee;
+  --bg-muted-pink: #e3ece8;
+  --bg-cream: #f8f2e8;
+  --pink-light: #d7e4de;
+  --pink-muted: #b8cec7;
+  --pink-accent: #9cbab0;
+  --pink-deep: #6f8981;
+  --lavender-muted: #d8d4db;
+  --beige-line: #dde0d6;
+  --brown-soft: #6f7d78;
+  --text-main: #505c58;
+  --text-sub: #7d8985;
+  --text-light: #9ca8a3;
+  --border-soft: rgba(125, 145, 136, 0.22);
+  --shadow-soft: rgba(73, 92, 84, 0.075);
+}
+
+.theme-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.swatch {
+  width: 17px;
+  height: 17px;
+  border: 1px solid rgba(255, 253, 251, 0.95);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(103, 76, 85, 0.1);
+}
+
+.swatch.strawberry {
+  background: linear-gradient(135deg, #f7edef, #d9b9c4 58%, #d8cfda);
+}
+
+.swatch.lavender {
+  background: linear-gradient(135deg, #f0ebf2, #cfc0d4 58%, #f7f1e9);
+}
+
+.swatch.mint {
+  background: linear-gradient(135deg, #edf3ee, #9cbab0 58%, #f8f2e8);
+}

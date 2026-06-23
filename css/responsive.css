@@ -1,0 +1,152 @@
+@media (max-width: 1060px) {
+  .cover-stage,
+  .diary-book,
+  .two-column,
+  .html-grid,
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cover-stage {
+    align-items: start;
+  }
+
+  .cover-copy {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .cover-notes {
+    justify-items: stretch;
+  }
+
+  .side-character {
+    justify-self: center;
+  }
+
+  .diary-book {
+    min-height: 0;
+  }
+
+  .ring-binder {
+    min-height: 30px;
+    order: 2;
+  }
+
+  .ring-binder::before {
+    background: repeating-linear-gradient(
+      90deg,
+      transparent 0 36px,
+      rgba(159, 116, 130, 0.32) 36px 37px,
+      transparent 37px 74px
+    );
+  }
+
+  .ring-binder::after {
+    width: 86%;
+    height: 14px;
+    border: 0;
+    border-top: 1px solid rgba(159, 116, 130, 0.3);
+    border-bottom: 1px solid rgba(159, 116, 130, 0.3);
+  }
+
+  .left-page {
+    border-right: 0;
+    border-bottom: 1px solid rgba(175, 145, 155, 0.18);
+    order: 1;
+  }
+
+  .right-page {
+    order: 3;
+  }
+
+  .diary-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  body {
+    font-size: 14px;
+  }
+
+  .cover-shell,
+  .diary-shell {
+    padding: 10px;
+  }
+
+  .cover-stage {
+    min-height: calc(100vh - 20px);
+  }
+
+  .cover-title {
+    font-size: clamp(2.75rem, 15vw, 4.45rem);
+  }
+
+  .cover-photo-wrap .polaroid img {
+    min-height: 320px;
+  }
+
+  .topbar {
+    align-items: stretch;
+    border-radius: 18px;
+    flex-direction: column;
+  }
+
+  .topbar .button-row {
+    width: 100%;
+  }
+
+  .topbar .button-row .btn,
+  .enter-panel .btn {
+    flex: 1 1 auto;
+  }
+
+  .field-grid,
+  .compare-grid,
+  .inspector-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diary-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .diary-book {
+    border-radius: 20px;
+  }
+
+  .diary-page {
+    padding: 14px;
+  }
+
+  .button-row {
+    align-items: stretch;
+  }
+
+  .button-row .btn {
+    flex: 1 1 auto;
+  }
+
+  .polaroid {
+    padding: 9px 9px 34px;
+  }
+
+  .polaroid img,
+  .polaroid .image-fill {
+    min-height: 186px;
+  }
+
+  .prompt-list-row {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+
+  .prompt-list-row img {
+    width: 72px;
+    height: 58px;
+  }
+
+  .prompt-list-row .button-row {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="666's Space icon">
+  <rect width="128" height="128" rx="28" fill="#faf7f6"/>
+  <rect x="17" y="17" width="94" height="94" rx="20" fill="#fffdfb" stroke="#e5d9d5" stroke-width="3"/>
+  <path d="M29 76c8-22 25-35 42-29 20 8 27 35 1 55-15-9-32-12-43-26Z" fill="#ead3da" stroke="#c99aaa" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M76 39c9-9 25-3 29 10 7 21-9 36-33 45-8-16-11-39 4-55Z" fill="#d8cfda" stroke="#9f7482" stroke-width="3" stroke-linejoin="round" opacity=".82"/>
+  <text x="64" y="75" text-anchor="middle" font-size="26" font-family="Georgia, serif" font-weight="400" fill="#8a7379">666</text>
+</svg>

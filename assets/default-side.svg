@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 520" role="img" aria-label="작은 캐릭터 기본 이미지">
+  <rect width="440" height="520" rx="20" fill="#fffdfb"/>
+  <path d="M84 198c-42-96 48-172 136-120 90-54 180 24 136 123 63 47 51 142-24 173 5 64-55 105-112 72-59 35-120-8-113-72-74-32-86-128-23-176Z" fill="#f1e3e7" stroke="#d9b9c4" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="164" cy="224" r="16" fill="#5d5055" opacity=".85"/>
+  <circle cx="276" cy="224" r="16" fill="#5d5055" opacity=".85"/>
+  <circle cx="158" cy="219" r="5" fill="#fffdfb"/>
+  <circle cx="270" cy="219" r="5" fill="#fffdfb"/>
+  <path d="M188 282c22 19 44 19 66 0" fill="none" stroke="#9f7482" stroke-width="4" stroke-linecap="round"/>
+  <path d="M97 133c26-38 65-53 117-45M338 133c-26-38-65-53-117-45" fill="none" stroke="#fffdfb" stroke-width="8" stroke-linecap="round" opacity=".72"/>
+  <path d="M132 399h176l26 98H106l26-98Z" fill="#fffdfb" stroke="#8a7379" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M184 409v78m72-78v78" stroke="#c99aaa" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+  <path d="M84 74h272" stroke="#e5d9d5" stroke-width="2" opacity=".8"/>
+  <text x="220" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="400" fill="#9f7482" opacity=".82">side visual</text>
+</svg>

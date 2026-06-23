@@ -1,0 +1,17 @@
+{
+  "name": "666's Space",
+  "short_name": "666 Space",
+  "description": "666의 저장소 - 브라우저에만 저장되는 다이어리형 정적 웹앱",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf7f6",
+  "theme_color": "#faf7f6",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

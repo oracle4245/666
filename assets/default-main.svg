@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" role="img" aria-label="대표 캐릭터 기본 이미지">
+  <defs>
+    <pattern id="paperDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.3" fill="#9f7482" opacity=".12"/>
+    </pattern>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfb"/>
+      <stop offset=".58" stop-color="#f7edef"/>
+      <stop offset="1" stop-color="#f8f2e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="540" rx="18" fill="url(#paper)"/>
+  <rect width="720" height="540" fill="url(#paperDots)"/>
+  <path d="M94 99c86-74 222-58 289 15 61-20 138 3 181 59 58 76 31 194-56 244-120 68-292 67-400-3C8 348 1 184 94 99Z" fill="#f1e3e7" stroke="#d9b9c4" stroke-width="4" opacity=".88"/>
+  <circle cx="274" cy="236" r="76" fill="#fffdfb" stroke="#8a7379" stroke-width="4" opacity=".9"/>
+  <circle cx="446" cy="236" r="76" fill="#fffdfb" stroke="#8a7379" stroke-width="4" opacity=".9"/>
+  <path d="M205 176c18-88 126-108 154-27 27-81 132-60 156 28" fill="none" stroke="#8a7379" stroke-width="4" stroke-linecap="round" opacity=".78"/>
+  <path d="M234 246c24 22 53 22 78 0M407 246c24 22 53 22 78 0" fill="none" stroke="#8a7379" stroke-width="4" stroke-linecap="round"/>
+  <path d="M336 294c20 17 43 17 63 0" fill="none" stroke="#9f7482" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M178 370c95 74 265 76 362 0" fill="none" stroke="#8a7379" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <path d="M139 110 98 74m469 52 48-30M115 395 70 435m528-35 49 43" stroke="#c99aaa" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+  <path d="M72 54c18 7 30 7 48 0m462 408c18 7 30 7 48 0" fill="none" stroke="#d8cfda" stroke-width="2" opacity=".65"/>
+  <text x="360" y="488" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="400" fill="#9f7482" opacity=".82">upload character</text>
+</svg>
